@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#030712">
+<title>VIBRA7 PRO LUCKY JET</title>
+<style>
+:root{color-scheme:dark;--blue:#08baff;--green:#39f36b;--muted:#91a3bd}
+*{box-sizing:border-box}body{margin:0;background:#030712;color:#f8fbff;font-family:Arial,Helvetica,sans-serif}
+main{max-width:520px;margin:auto;min-height:100vh;padding:22px 16px 32px;background:radial-gradient(ellipse at 50% 35%,#0b1c35 0,#030712 60%)}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 20px}
+h1{font-size:25px;line-height:1.05;margin:0;font-style:italic}h1 span{display:block;color:#04baff;font-size:31px;margin-top:4px}
+.pill{border:1px solid #187b43;background:#062716;color:#63ff8d;border-radius:30px;padding:10px 12px;font-size:11px;font-weight:bold;white-space:nowrap}
+.status{border:1px solid #743b42;background:#1c090d;border-radius:17px;padding:15px;margin:12px 0 25px;color:#ff8b91}
+.status strong{display:block;letter-spacing:2px;font-size:13px;margin-bottom:8px}.status p{margin:0;color:#d2aeb3;font-size:13px;line-height:1.5}
+.ring{width:min(84vw,380px);height:min(84vw,380px);max-width:380px;max-height:380px;border-radius:50%;border:9px solid #102c49;box-shadow:0 0 0 2px #061323,0 0 28px #007dff55,inset 0 0 35px #007dff22;margin:0 auto 23px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;text-align:center}
+.ring:before{content:"";position:absolute;inset:-13px;border-radius:50%;border:2px solid #075aa5}
+.robot{font-size:65px;filter:drop-shadow(0 0 12px #18caff);margin-bottom:4px}
+.mult{font-size:49px;font-weight:900;color:var(--green);text-shadow:0 0 17px #1aff6a66;min-height:58px}
+.sub{font-size:10px;letter-spacing:2px;color:#b7c7db;margin-top:5px}
+.metrics{display:grid;gap:9px;margin:18px 0}
+.metric{border:1px solid #124c91;background:#050d20;border-radius:13px;padding:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.metric span{font-size:12px;color:#c4d2e5}.metric b{font-size:16px;text-align:right}
+button{width:100%;border:0;border-radius:40px;padding:18px 14px;background:linear-gradient(90deg,#00b934,#00ed55);color:white;font-size:20px;font-weight:900;letter-spacing:1px;box-shadow:0 0 22px #00d94c55;margin:8px 0;cursor:pointer}
+button:disabled{opacity:.48;cursor:not-allowed;box-shadow:none}
+.note{font-size:11px;line-height:1.5;color:#91a3bd;text-align:center;margin:12px 4px}
+.panel{border:1px solid #26364e;background:#070f1e;border-radius:14px;padding:14px;margin-top:20px}
+.panel h2{font-size:14px;margin:0 0 9px;color:#66cfff}
+.panel p{font-size:12px;line-height:1.5;color:#aebdd0;margin:0}
+footer{text-align:center;color:#5c9fe2;font-size:11px;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+<header><h1>VIBRA7 PRO<span>LUCKY JET</span></h1><div class="pill">● MODE AUTOMATIQUE</div></header>
+<section class="status" role="status">
+<strong>⚠ SOURCE NON CONNECTÉE</strong>
+<p>Aucune donnée réelle de 1win n'est reçue. La prédiction reste indisponible : aucun multiplicateur ni pourcentage ne sera inventé.</p>
+</section>
+<div class="sub" style="text-align:center;margin-bottom:14px">PROCHAIN TOUR LUCKY JET</div>
+<section class="ring">
+<div class="robot" aria-hidden="true">🤖</div>
+<div class="mult">—</div>
+<div class="sub">EN ATTENTE DE DONNÉES RÉELLES</div>
+</section>
+<section class="metrics">
+<div class="metric"><span>◷ Heure du signal</span><b>—</b></div>
+<div class="metric"><span>🚀 Moment conseillé</span><b>—</b></div>
+<div class="metric"><span>▥ Confiance statistique</span><b>—</b></div>
+<div class="metric"><span>⬡ Fiabilité vérifiée</span><b>Non mesurée</b></div>
+</section>
+<button disabled>PRÉDICTION — SOURCE REQUISE</button>
+<p class="note">Le bouton sera activé après réception de manches réelles et validation du flux. Une estimation statistique ne garantit jamais le prochain résultat d'un jeu aléatoire.</p>
+<section class="panel">
+<h2>ÉTAT DE CONNEXION</h2>
+<p>Cette première version est l'interface Android mobile. Elle ne se connecte pas encore à 1win : il faut développer et autoriser un agent de capture compatible, puis vérifier que les manches terminées sont bien transmises au serveur.</p>
+</section>
+<footer>VIBRA7 PRO • Analyse statistique • Pas de garantie de gain</footer>
+</main>
+</body>
+</html>
